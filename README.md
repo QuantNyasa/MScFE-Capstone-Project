@@ -21,13 +21,14 @@ CAPSTONE PROJECT<br>
 <b>Data:</b> Malawi All Share Index: 14<sup>th</sup> July 2018 – 13<sup>th</sup> May 2026</div>
 <!-- Recommended Studying Playlist: Two Steps From Hell, Most Powerful Epic Music mix, https://youtu.be/9O4_awEHh1g?si=Albr-HF2KHJDWaVc-->
 
+---
 ### **Research Objectives** 
 1. Analyse the statistical properties of MASI. 
 2. Identify the appropriate model for estimating the volatility of MASI on the full sample.  
 3. Identify the appropriate models for forecasting the volatility of MASI based on out-of-sample forecasts. 
 4. Report the volatility dynamics of MASI.
 
------------------------------------------------
+---
 ### **Summary Statistics**
 | **Period** | **Description** | **Value** |
 |---|---|---:|
