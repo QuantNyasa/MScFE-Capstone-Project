@@ -21,13 +21,13 @@ CAPSTONE PROJECT<br>
 <b>Data:</b> Malawi All Share Index: 14<sup>th</sup> July 2018 – 13<sup>th</sup> May 2026</div>
 <!-- Recommended Studying Playlist: Two Steps From Hell, Most Powerful Epic Music mix, https://youtu.be/9O4_awEHh1g?si=Albr-HF2KHJDWaVc-->
 
-## **RESEARCH OBJECIVE** 
+### **Research Objectives** 
 1. Analyse the statistical properties of MASI. 
 2. Identify the appropriate model for estimating the volatility of MASI on the full sample.  
 3. Identify the appropriate models for forecasting the volatility of MASI based on out-of-sample forecasts. 
 4. Report the volatility dynamics of MASI.
 
-## **SUMMARY STATISTICS**
+### **Summary Statistics**
 | **Period** | **Description** | **Value** |
 |---|---|---:|
 | | Start Date | 2018-06-14 |
@@ -46,9 +46,14 @@ CAPSTONE PROJECT<br>
 | | Skewness | 1.0464 |
 | | Excess Kurtosis | 12.0872 |
 
+### **Normality Test**
+| Test | Test Statistic | p-value | Decision |
+|:---|---:|---:|:---|
+| Jarque-Bera | 11,599.5459 | 0.0000 | Reject H₀ |
+| Shapiro-Wilk | 0.7161 | 0.0000 | Reject H₀ |
 
 
-## **KEY FINDINGS** 
+### **Key Findings** 
 ### **Descriptive Statistics**
 | Model | Log-Likelihood | AIC | BIC | LL Rank | AIC Rank | BIC Rank |
 |---|---:|---:|---:|---:|---:|---:|
@@ -68,14 +73,27 @@ CAPSTONE PROJECT<br>
 | EGARCH(1,0,1)-skewt | -949.739897 | 1911.479794 | 1944.617440 | 15 | 14 | 12 |
 | EGARCH(1,0,2)-skewt | -949.739897 | 1913.479794 | 1952.140381 | 14 | 15 | 14 |
 
-### **Normality Test**
-| Test | Test Statistic | p-value | Decision |
-|:---|---:|---:|:---|
-| Jarque-Bera | 11,599.5459 | 0.0000 | Reject H₀ |
-| Shapiro-Wilk | 0.7161 | 0.0000 | Reject H₀ |
 
-### **Distribution**
-| Statistic | Value |
-|:---|---:|
-| Skewness | 1.0464 |
-| Excess kurtosis | 12.0872 |
+## ** Out-of-Sample Performance**
+| Rank | Model | MAE | RMSE | QLIKE | Observations |
+|---:|:---|---:|---:|---:|---:|
+| 1 | APARCH(1,1,1)-skewt | 0.671200 | 1.529418 | **0.828244** | 215 |
+| 2 | TGARCH(1,1,2)-skewt | 0.632305 | 1.510493 | 0.907104 | 215 |
+| 3 | TGARCH(1,1,1)-skewt | 0.632248 | 1.510485 | 0.907243 | 215 |
+| 4 | TGARCH(2,1,2)-skewt | 0.632254 | 1.510489 | 0.907258 | 215 |
+| 5 | TGARCH(2,1,1)-skewt | 0.632223 | 1.510479 | 0.907379 | 215 |
+| 6 | TGARCH(1,0,1)-skewt | **0.607968** | **1.481610** | 1.176795 | 215 |
+| 7 | EGARCH(2,1,2)-skewt | 4.508605 | 5.919081 | 1.579170 | 215 |
+| 8 | EGARCH(2,1,1)-skewt | 4.509751 | 5.923850 | 1.579654 | 215 |
+| 9 | EGARCH(1,1,1)-skewt | 4.550067 | 5.969473 | 1.585633 | 215 |
+| 10 | EGARCH(1,1,2)-skewt | 4.550316 | 5.969856 | 1.585660 | 215 |
+| 11 | EGARCH(2,0,2)-skewt | 11.771805 | 46.649516 | 1.802473 | 215 |
+| 12 | EGARCH(2,0,1)-skewt | 11.772744 | 46.657445 | 1.802480 | 215 |
+| 13 | EGARCH(1,0,2)-skewt | 11.674622 | 45.052046 | 1.802558 | 215 |
+| 14 | EGARCH(1,0,1)-skewt | 11.481530 | 41.023209 | 1.804840 | 215 |
+| 15 | APARCH(2,0,2)-skewt | 8.139702 | 11.412108 | 1.988951 | 215 |
+| 16 | APARCH(1,0,1)-skewt | 7.718343 | 10.735625 | 2.041282 | 215 |
+| 17 | APARCH(2,0,1)-skewt | 7.882980 | 11.004663 | 2.089981 | 215 |
+| 18 | APARCH(1,1,2)-skewt | 8.944429 | 12.239809 | 2.100138 | 215 |
+| 19 | APARCH(2,1,2)-skewt | 8.769211 | 12.061060 | 2.160385 | 215 |
+| 20 | APARCH(2,1,1)-skewt | 8.643621 | 11.889499 | 2.196753 | 215 |
