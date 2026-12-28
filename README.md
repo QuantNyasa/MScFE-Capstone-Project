@@ -23,11 +23,22 @@ CAPSTONE PROJECT<br>
 <hr>
 
 ### **Research Objectives** 
-
+The goal is to compare six GARCH family models that are often used to model volatility in emerging markets and identify the best model for estimating and forecasting the volatility of the Malawi All Share Index (MASI):
 1. Analyse the statistical properties of MASI. 
 2. Identify the appropriate model for estimating the volatility of MASI on the full sample.  
 3. Identify the appropriate models for forecasting the volatility of MASI based on out-of-sample forecasts. 
 4. Report the volatility dynamics of MASI.
+
+### **Volatility Models Fitted**
+| Model Family | Distributions | Orders (p, o, q) | Number of Models |
+|---|---|---|---|
+| GARCH | normal, t, ged, skewt | (1,1), (1,2), (2,1), (2,2) | 16 |
+| EGARCH | normal, t, ged, skewt | (1,0,1), (1,1,1), (2,0,1), (2,1,1), (1,0,2), (1,1,2), (2,0,2), (2,1,2) | 32 |
+| GJR-GARCH | normal, t, ged, skewt | (1,0,1), (1,1,1), (2,0,1), (2,1,1), (1,0,2), (1,1,2), (2,0,2), (2,1,2) | 32 |
+| TGARCH | normal, t, ged, skewt | (1,0,1), (1,1,1), (2,0,1), (2,1,1), (1,0,2), (1,1,2), (2,0,2), (2,1,2) | 32 |
+| APARCH | normal, t, ged, skewt | (1,0,1), (1,1,1), (2,0,1), (2,1,1), (1,0,2), (1,1,2), (2,0,2), (2,1,2) | 32 |
+| FIGARCH | normal, t, ged, skewt | (1,1) | 4 |
+| **Total** | | | **148** |
 
 ### **Summary Statistics**
 | **Period** | **Description** | **Value** |
