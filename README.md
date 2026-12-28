@@ -20,7 +20,7 @@ CAPSTONE PROJECT<br>
 <b>Date:</b> October 2026<br>
 <b>Data:</b> Malawi All Share Index: 14<sup>th</sup> July 2018 – 13<sup>th</sup> May 2026</div>
 <!-- Recommended Studying Playlist: Two Steps From Hell, Most Powerful Epic Music mix, https://youtu.be/9O4_awEHh1g?si=Albr-HF2KHJDWaVc-->
-
+<hr>
 ### **Research Objectives** 
 1. Analyse the statistical properties of MASI. 
 2. Identify the appropriate model for estimating the volatility of MASI on the full sample.  
@@ -53,7 +53,7 @@ CAPSTONE PROJECT<br>
 | Shapiro-Wilk | 0.7161 | 0.0000 | Reject H₀ |
 
 
-### **Key Findings** 
+## **Key Findings** 
 ### **Descriptive Statistics**
 | Model | Log-Likelihood | AIC | BIC | LL Rank | AIC Rank | BIC Rank |
 |---|---:|---:|---:|---:|---:|---:|
@@ -74,7 +74,7 @@ CAPSTONE PROJECT<br>
 | EGARCH(1,0,2)-skewt | -949.739897 | 1913.479794 | 1952.140381 | 14 | 15 | 14 |
 
 
-## ** Out-of-Sample Performance**
+### **Out-of-Sample Performance**
 | Rank | Model | MAE | RMSE | QLIKE | Observations |
 |---:|:---|---:|---:|---:|---:|
 | 1 | APARCH(1,1,1)-skewt | 0.671200 | 1.529418 | **0.828244** | 215 |
